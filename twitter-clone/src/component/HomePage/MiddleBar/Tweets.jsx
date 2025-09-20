@@ -4,7 +4,7 @@ import './Tweets.css';
 function Tweets() {
     return (
         <>
-        {/* <div className="posts"> */}
+  
             <div className="posts_home">
                 <div style={{margin:"10px 10px"}}>Home</div>
             <div className='posts_home1'>
